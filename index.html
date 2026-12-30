@@ -1,40 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>UI card</title>
-  </head>
-  <body>
-    <div class="container">
-      <div class="card">
-        <div class="imgbx">
-          <img src="NikeShoes.png" alt="NikeShoes" />
-        </div>
-        <div class="contentbx">
-          <h2>Nike Shoes</h2>
-          <div class="size">
-            <h3>size:</h3>
-            <span>7</span>
-            <span>8</span>
-            <span>9</span>
-            <span>10</span>
-          </div>
-          <div class="color">
-            <h3>color:</h3>
-            <span id="color-1"></span>
-            <span id="color-2"></span>
-            <span id="color-3"></span>
-          </div>
-          <a
-            href="https://www.nike.com/in/t/court-vision-low-next-nature-shoes-N2fFHb/DH2987-101"
-            target="#"
-            >buy now</a
-          >
-        </div>
-      </div>
-    </div>
-  </body>
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bunny Ears | Tie your shoe</title>
+<meta name="description" content="A shoe lace shop page where a shoe is tied with two bunny ears as you scroll. At the end the bow blinks.">
+<link rel="icon" href="img/top.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Bunny Ears</a>
+  <nav aria-label="Main"><a href="#make">Tie it</a><a href="#menu">Laces</a><a href="#about">Grandpa</a><a href="#find">Loose</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>One ear,</i></span> <span><i>two ears</i></span></h1>
+  <div class="bw"><svg viewBox="0 0 400 400" role="img" aria-label="The top of a purple shoe with a white bow"><path d="M200 20Q300 20 306 150Q330 240 312 330Q290 386 200 386T88 330Q70 240 94 150Q100 20 200 20Z" fill="#7b3ff2"/><path d="M200 20Q300 20 303 122Q200 90 97 122Q100 20 200 20Z" fill="#5a22c9"/><path d="M150 140H250V320Q200 340 150 320Z" fill="#5a22c9"/><g stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"><path d="M136 150H264M136 190L264 230M264 190L136 230M136 230L264 270M264 230L136 270"/></g><g class="e1"><path d="M200 252Q90 70 50 190Q50 310 200 262Z" fill="none" stroke="#fff" stroke-width="21" stroke-linejoin="round"/></g><g class="e2"><path d="M200 252Q310 70 350 190Q350 310 200 262Z" fill="none" stroke="#fff" stroke-width="21" stroke-linejoin="round"/></g><path d="M190 270Q150 320 150 372M210 270Q250 320 250 372" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/><ellipse cx="200" cy="258" rx="44" ry="38" fill="#fff"/><g class="ey" fill="#2b1a4a"><circle cx="185" cy="252" r="5.5"/><circle cx="215" cy="252" r="5.5"/></g><path d="M194 266H206L200 273Z" fill="#ff4d3d"/></svg></div>
+  <div class="say"><p>Laces for people who can tie them, and one thing for people who cannot.</p><a class="btn" href="#menu">Find my laces</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="bw"><rect width="600" height="600" rx="40"/></clipPath></defs><g clip-path="url(#bw)"><rect width="600" height="600" fill="#16b98a"/><path d="M300-120Q560-120 566 130Q610 420 560 640H40Q-10 420 34 130Q40-120 300-120Z" fill="#7b3ff2"/><path d="M180-20H420V470Q300 520 180 470Z" fill="#5a22c9"/><g fill="#2b1a4a"><circle cx="150" cy="40" r="13"/><circle cx="450" cy="40" r="13"/><circle cx="150" cy="130" r="13"/><circle cx="450" cy="130" r="13"/><circle cx="150" cy="220" r="13"/><circle cx="450" cy="220" r="13"/></g><g stroke="#fff" stroke-width="28" stroke-linecap="round" fill="none"><path d="M150 40L450 130M450 40L150 130M150 130L450 220M450 130L150 220"/><g id="ta"></g></g><g id="fc"><ellipse cx="300" cy="330" rx="66" ry="56" fill="#fff"/><g id="yy" fill="#2b1a4a"><circle cx="278" cy="322" r="8"/><circle cx="322" cy="322" r="8"/></g><path d="M290 342H310L300 353Z" fill="#ff4d3d"/><path d="M300 353V360M300 360Q290 370 282 362M300 360Q310 370 318 362" stroke="#2b1a4a" stroke-width="4" fill="none" stroke-linecap="round"/></g></g></svg></div>
+  <div><h2>Hold still</h2><ol id="steps">
+    <li><h3>Cross</h3><p>Left over right. Your left. The other left.</p></li>
+    <li><h3>One ear</h3><p>Make a bunny ear. Hold it. Do not breathe.</p></li>
+    <li><h3>Two ears</h3><p>Another ear, the same size. Nearly the same size.</p></li>
+    <li><h3>Pull</h3><p>And there it is. Oh. It is looking at us.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Things to tie</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Grandpa does it differently</h2><p class="rise">Grandpa does not make ears. Grandpa makes one loop, goes round, does something very quick, and it is done. Nobody has ever seen it.</p><p class="rise">We asked for it slowly. It was the same speed, but Grandpa was talking.</p></div>
+  <div class="pic2 rise"><img src="img/boo.webp" alt="A red boot with white laces" width="424" height="543" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/kno.webp" alt="A pink knot" width="582" height="449" loading="lazy"></div>
+  <div><h2 class="rise">Why is it loose again?</h2><p class="rise">Because you are carrying two bags and a coffee. That is when it happens. It waits.</p><p class="rise"><a class="btn" href="#menu">Try sticky straps</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(28vw,448px)"><span style="--i:0">A</span><span style="--i:1">g</span><span style="--i:2">a</span><span style="--i:3">i</span><span style="--i:4">n</span><span style="--i:5">!</span></p><div class="wrap foot"><p>It is loose. It was loose when we said tight.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
